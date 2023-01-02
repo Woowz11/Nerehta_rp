@@ -1,0 +1,75 @@
+#space-station-14\Content.Shared\CCVar\CCVars.cs
+#https://github.com/space-wizards/RobustToolbox/blob/master/Robust.Shared/CVars.cs
+
+[net]
+#tickrate = 30
+upnp = true
+
+[hub]
+advertise = true
+
+[server]
+id = "nerehkta_rp"
+
+[game]
+desc = ""
+hostname = "[RU][LRP][18+][В РАЗРАБОТКЕ] Нерехта Рп II" 					
+#maxplayers = 4096 										
+#lobbyenabled = true 									
+lobbyduration = 30 											
+disallowlatejoins = false 									
+#maxcharacterslost = 32									  
+map_memory_depth = 1 										
+#station_offset = false 									
+
+[physics]
+mob_pushing = true 
+
+[ambience]
+#max_sounds = 32
+
+[explosion]
+#tiles_per_tick = 75
+
+[atmos]
+space_wind = true
+monstermos_rip_tiles = false 
+
+[vote]
+map_enabled = true
+preset_enabled = true
+restart_required_ratio = 0.5
+timermap = 30
+timerrestart = 60
+timerpreset = 30
+timeralone = 10
+
+[shuttle]
+camera_rotation_locked = true 
+
+[chat]
+#max_message_length = 100000
+
+[afk]
+#time = 30.0
+
+[rules]
+time = 0.0
+
+[ghost]
+role_time = 0.0
+
+[infolinks]
+forum = ""
+github = ""
+discord = "https://discord.gg/ESfHV9Zdkc"
+website = ""
+wiki = ""
+patreon = ""
+bug_report = ""
+
+[looc]
+enabled = true
+
+[log]
+enabled = true

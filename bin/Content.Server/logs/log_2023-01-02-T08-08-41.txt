@@ -1,0 +1,63 @@
+2023-01-02T20:08:41.1001173+03:00 [INFO] srv: Name: [RU][LRP][18+][В РАЗРАБОТКЕ] Нерехта Рп II
+2023-01-02T20:08:41.1068643+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-02T20:08:41.1070294+03:00 [INFO] srv: Max players: 256
+2023-01-02T20:08:42.0659410+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-02T20:08:42.1286824+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-02T20:08:42.1513611+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-02T20:08:49.7102807+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-02T20:08:56.7413091+03:00 [INFO] ticker: Restarting round!
+2023-01-02T20:08:56.7847081+03:00 [INFO] ticker: Starting round!
+2023-01-02T20:08:56.7942928+03:00 [INFO] ticker: Added game rule Sandbox
+2023-01-02T20:08:56.8052610+03:00 [INFO] map: Creating new map 1
+2023-01-02T20:08:56.9280444+03:00 [INFO] mapsel: selecting the next map from the rotation queue
+2023-01-02T20:08:56.9295851+03:00 [INFO] mapsel: map queue: Omega
+2023-01-02T20:08:56.9450927+03:00 [INFO] mapsel: eligible queue: (Cluster, 1), (Moose, 1), (Omega, 0)
+2023-01-02T20:08:56.9583835+03:00 [INFO] loader: No user map found: /Maps/cluster.yml
+2023-01-02T20:08:56.9706581+03:00 [INFO] loader: Loading Map: /Maps/cluster.yml
+2023-01-02T20:09:09.7681861+03:00 [INFO] loader: Loading map file with a root node onto an existing map!
+2023-01-02T20:09:09.7850586+03:00 [INFO] map: Deleting map 1
+2023-01-02T20:09:09.7911218+03:00 [WARN] map: Setting map 1 root to entity 124, but entity thinks it is root node of map 7.
+2023-01-02T20:09:11.7990237+03:00 [INFO] station: Set up station NT14 Cluster Station QT-936 (8757).
+2023-01-02T20:09:11.8006030+03:00 [INFO] station: Adding grid 129:129 to station NT14 Cluster Station QT-936 (8757)
+2023-01-02T20:09:11.8006554+03:00 [INFO] ticker: Loaded maps in 14 872,94ms.
+2023-01-02T20:09:11.8023859+03:00 [INFO] ticker: Started game rule Sandbox
+2023-01-02T20:09:15.6676197+03:00 [INFO] SERVER: Счастливого Нового года!
+2023-01-02T20:09:15.6727961+03:00 [INFO] SERVER: OOC чат был отключен.
+2023-01-02T20:09:15.7976109+03:00 [INFO] hub: hub.server_url unset. Trying to determine IP address automatically...
+2023-01-02T20:09:16.4011528+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-02T20:09:16.4066167+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-02T20:09:16.4150924+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-02T20:09:16.4165398+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-02T20:09:16.4165781+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-02T20:09:16.4166061+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-02T20:09:16.4166361+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-02T20:09:16.4166662+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-02T20:09:16.4166925+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-02T20:09:16.4231282+03:00 [WARN] net: "0.0.0.0": "Ignoring multiple Connect() most likely due to a delayed Approval"
+2023-01-02T20:09:16.4237144+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-02T20:09:16.4237434+03:00 [INFO] net: "::": "Network thread started"
+2023-01-02T20:09:16.4238713+03:00 [WARN] net: "::": "Ignoring multiple Connect() most likely due to a delayed Approval"
+2023-01-02T20:09:16.5567587+03:00 [INFO] net: Peer 1D491206C55EEA64 disconnected while handshake was in-progress.
+2023-01-02T20:09:16.7850616+03:00 [INFO] net: "::": "Initiated average roundtrip time to 155,62 ms Remote time is: 30,623766357958985"
+2023-01-02T20:09:16.9987912+03:00 [INFO] net: Approved "[::1]:64740" with username "localhost@JoeGenero" user ID "ed019daf-35dd-4676-90e4-e47d67b38036" into the server
+2023-01-02T20:09:17.0022145+03:00 [INFO] net: Sending message name string table to ::1.
+2023-01-02T20:09:17.3346255+03:00 [INFO] net: "[::1]:64740": Connected
+2023-01-02T20:09:17.3412100+03:00 [INFO] cfg: [::1]:64740/ed019daf-35dd-4676-90e4-e47d67b38036: Sending server info...
+2023-01-02T20:09:18.2155926+03:00 [INFO] root: Session localhost@JoeGenero transferred to entity 12101.
+2023-01-02T20:09:19.7973649+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -6, msgT: 0, cT: 6, player: localhost@JoeGenero
+2023-01-02T20:09:19.8826199+03:00 [INFO] hub: Guessed server address to be "ss14://46.237.57.21:1212/"
+2023-01-02T20:09:20.4504672+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:45188
+2023-01-02T20:09:20.7549243+03:00 [INFO] hub: Successfully advertised to hub with address "ss14://46.237.57.21:1212/"
+2023-01-02T20:09:21.8439941+03:00 [INFO] statushost.http: GET /status from 80.64.101.195:64453
+2023-01-02T20:09:24.8533196+03:00 [INFO] statushost.http: GET /status from 177.87.107.67:23848
+2023-01-02T20:09:25.3610022+03:00 [INFO] statushost.http: GET /status from 109.196.78.197:1327
+2023-01-02T20:09:26.5649346+03:00 [INFO] statushost.http: GET /status from 109.196.78.197:1327
+2023-01-02T20:09:27.8709114+03:00 [INFO] statushost.http: GET /status from 37.188.17.55:62863
+2023-01-02T20:09:30.9162188+03:00 [INFO] statushost.http: GET /status from 85.192.188.137:8006
+2023-01-02T20:09:32.0099559+03:00 [INFO] statushost.http: GET /status from 83.139.140.17:57517
+2023-01-02T20:09:32.9930317+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:45422
+2023-01-02T20:09:33.0021796+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:45486
+2023-01-02T20:09:33.6506286+03:00 [INFO] statushost.http: GET /status from 71.161.238.80:61347
+2023-01-02T20:09:35.1342207+03:00 [INFO] net: "[::1]:64740": Disconnected ("Client shutting down")
+2023-01-02T20:09:35.1608105+03:00 [INFO] statushost.http: GET /status from 178.155.4.46:61784
+2023-01-02T20:09:37.4361920+03:00 [INFO] srv: ProcessExited, shutting down...
