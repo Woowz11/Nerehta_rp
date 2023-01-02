@@ -5,6 +5,7 @@ using Robust.Shared.Map;
 using Robust.Shared.Maths;
 using Robust.Shared.Serialization.Manager.Attributes;
 using Robust.Shared.ViewVariables;
+using Robust.Client.Input;
 
 namespace Robust.Client.GameObjects
 {
@@ -13,6 +14,7 @@ namespace Robust.Client.GameObjects
     {
         [Dependency] private readonly IEyeManager _eyeManager = default!;
         [Dependency] private readonly IEntityManager _entityManager = default!;
+        [Dependency] private readonly IInputManager _inputManager = default!;
 
         [ViewVariables]
         private Eye? _eye = default!;
@@ -181,8 +183,8 @@ namespace Robust.Client.GameObjects
             }
 
             var Position_Player = xform.MapPosition.Position;
-            var Position_Cursor = IEyeManager.ScreenToMap(IInputManager.MouseScreenPosition).Position;
-            _eye.Position = MapCoordinates(Vector2.Lerp(Position_Player,Position_Cursor,0.75f),xform.MapPosition.MapId);
+            var Position_Cursor = _eyeManager.ScreenToMap(_inputManager.MouseScreenPosition).Position;
+            _eye.Position = new MapCoordinates(Vector2.Lerp(Position_Player,Position_Cursor,0.75f),xform.MapPosition.MapId);
         }
     }
 }
