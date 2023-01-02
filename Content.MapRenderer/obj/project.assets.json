@@ -10068,14 +10068,14 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.MapRenderer\\Content.MapRenderer.csproj",
+      "projectUniqueName": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.MapRenderer\\Content.MapRenderer.csproj",
       "projectName": "Content.MapRenderer",
-      "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.MapRenderer\\Content.MapRenderer.csproj",
+      "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.MapRenderer\\Content.MapRenderer.csproj",
       "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.MapRenderer\\obj\\",
+      "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.MapRenderer\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\NuGet.Config",
+        "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
         "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -10092,11 +10092,11 @@
         "net7.0": {
           "targetAlias": "net7.0",
           "projectReferences": {
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.IntegrationTests\\Content.IntegrationTests.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.IntegrationTests\\Content.IntegrationTests.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.UnitTesting\\Robust.UnitTesting.csproj"
             }
           }
         }

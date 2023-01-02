@@ -22,3 +22,15 @@ C:\Users\woowz11\Desktop\NEREHTA_RP_2\space-station-14\Content.Shared.Database\o
 C:\Users\woowz11\Desktop\NEREHTA_RP_2\space-station-14\Content.Shared.Database\obj\Debug\net7.0\refint\Content.Shared.Database.dll
 C:\Users\woowz11\Desktop\NEREHTA_RP_2\space-station-14\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.pdb
 C:\Users\woowz11\Desktop\NEREHTA_RP_2\space-station-14\Content.Shared.Database\obj\Debug\net7.0\ref\Content.Shared.Database.dll
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\bin\Debug\net7.0\Content.Shared.Database.deps.json
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\bin\Debug\net7.0\Content.Shared.Database.dll
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\bin\Debug\net7.0\Content.Shared.Database.pdb
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.csproj.AssemblyReference.cache
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.AssemblyInfoInputs.cache
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.AssemblyInfo.cs
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.csproj.CoreCompileInputs.cache
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.dll
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\refint\Content.Shared.Database.dll
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\Content.Shared.Database.pdb
+C:\Users\woowz11\Desktop\NEREHTA_RP_2\Nerehta_rp\Content.Shared.Database\obj\Debug\net7.0\ref\Content.Shared.Database.dll

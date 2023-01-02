@@ -1189,14 +1189,14 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Tools\\Content.Tools.csproj",
+      "projectUniqueName": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Tools\\Content.Tools.csproj",
       "projectName": "Content.Tools",
-      "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Tools\\Content.Tools.csproj",
+      "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Tools\\Content.Tools.csproj",
       "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Tools\\obj\\",
+      "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Tools\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\NuGet.Config",
+        "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
         "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1213,8 +1213,8 @@
         "net7.0": {
           "targetAlias": "net7.0",
           "projectReferences": {
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
             }
           }
         }

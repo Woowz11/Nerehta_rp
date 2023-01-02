@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "pU712pnmu2rLTuK0vmrHaUGvAVgEjjGcoMmjW/WnU3Tq535Xp+QWWTnSX5B/4EXSzJpUQlujSZ/rKp4hINP+zw==",
+  "dgSpecHash": "W9lj4rL8us8ZPVBtznio+6Y2wbQjr5N168qKs88wJAgIGRpuALc8tDf5Gf7lMNctH77BsdCegCbT+/gCvF10/g==",
   "success": true,
-  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Packaging\\Content.Packaging.csproj",
+  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Packaging\\Content.Packaging.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\libsodium\\1.0.18\\libsodium.1.0.18.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\linguini.bundle\\0.1.3\\linguini.bundle.0.1.3.nupkg.sha512",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wP9A6I+FoVu01MD0W+uVwxYMNM+Yxyn+VTMyrvKkO2M3PzqfT/JY45zcaOYIWcwD/XXKejdimdEUqim+FZ6NLQ==",
+  "dgSpecHash": "UkzsLHXaui04e9jRZSBg/gXODrqkzVvm8l+9YJU1Dq3zboTkar2swPl9C7yufIKrpv+d/x/STDDRt+fSi+r1LA==",
   "success": true,
-  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Shared\\Content.Shared.csproj",
+  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Shared\\Content.Shared.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\jetbrains.annotations\\2022.1.0\\jetbrains.annotations.2022.1.0.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\libsodium\\1.0.18\\libsodium.1.0.18.nupkg.sha512",

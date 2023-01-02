@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2Cp/RtPnCLHP2iDB48eQ+rOpGLoxtUZJpFVR/mSBTGXU1vH4KFQK4DK7MLQ4SAyYfvD7kN3sPnRtWxjyaVB5Pg==",
+  "dgSpecHash": "f3ViW+EvJXkFSels9IyFJtkWOoMcCmUVUgg8R9j7viNwFQ/ty8VhW5i6pUObmHDa+DqrY0htU0B/IaNwGqLetQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Pow3r\\Pow3r.csproj",
+  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Pow3r\\Pow3r.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\imgui.net\\1.87.3\\imgui.net.1.87.3.nupkg.sha512",

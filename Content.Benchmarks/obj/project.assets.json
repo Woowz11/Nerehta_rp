@@ -10105,14 +10105,14 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Benchmarks\\Content.Benchmarks.csproj",
+      "projectUniqueName": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Benchmarks\\Content.Benchmarks.csproj",
       "projectName": "Content.Benchmarks",
-      "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Benchmarks\\Content.Benchmarks.csproj",
+      "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Benchmarks\\Content.Benchmarks.csproj",
       "packagesPath": "C:\\Users\\woowz11\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Benchmarks\\obj\\",
+      "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Benchmarks\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\NuGet.Config",
+        "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
         "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -10129,35 +10129,35 @@
         "net7.0": {
           "targetAlias": "net7.0",
           "projectReferences": {
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Client\\Content.Client.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Client\\Content.Client.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Client\\Content.Client.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Client\\Content.Client.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.IntegrationTests\\Content.IntegrationTests.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.IntegrationTests\\Content.IntegrationTests.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.IntegrationTests\\Content.IntegrationTests.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Server\\Content.Server.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Server\\Content.Server.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Server\\Content.Server.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Server\\Content.Server.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Shared\\Content.Shared.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Shared\\Content.Shared.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Shared\\Content.Shared.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Shared\\Content.Shared.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Tests\\Content.Tests.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Tests\\Content.Tests.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Tests\\Content.Tests.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Tests\\Content.Tests.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Benchmarks\\Robust.Benchmarks.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Client\\Robust.Client.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Client\\Robust.Client.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Server\\Robust.Server.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Server\\Robust.Server.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared.Maths\\Robust.Shared.Maths.csproj"
             },
-            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
-              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
+            "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj": {
+              "projectPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared\\Robust.Shared.csproj"
             }
           }
         }

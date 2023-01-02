@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Aj3reyicrZFhj0IOFAZEUlRy2JaAf9uvL6H8AW9Y++TEFrStDlnEzoztttqmx6ixmD0Mzq9yjpsgRwrS1FeSgg==",
+  "dgSpecHash": "m2Ap2PVGiADccK9BMUg+2Vf8yUIVtX4m+WCuppz7Acf8u3MU0IwrgPBzRduOVq9NaNmiGhGYARTVuJdgsjZw/w==",
   "success": true,
-  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Server\\Content.Server.csproj",
+  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Server\\Content.Server.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\jetbrains.annotations\\2022.1.0\\jetbrains.annotations.2022.1.0.nupkg.sha512",

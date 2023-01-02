@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2ex+IkRWSbGaiKlF1RI5y0MoAb/icCMvyZ8USTYuQ/AxzGEEyxL0uXDZ2f58/dviYQefyR7btr4QSPYedD9twg==",
+  "dgSpecHash": "fHjaxY8DWDL4qFjYObmQ9qDc/KQ9F4ma1T9kaedST6c0o8FiAMIsNkANVBWQJYcQr4F1dZ2rS5qXZiHAPgc2Ag==",
   "success": true,
-  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\space-station-14\\Content.Client\\Content.Client.csproj",
+  "projectFilePath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\Content.Client\\Content.Client.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\woowz11\\.nuget\\packages\\discordrichpresence\\1.0.175\\discordrichpresence.1.0.175.nupkg.sha512",
     "C:\\Users\\woowz11\\.nuget\\packages\\humanizer.core\\2.2.0\\humanizer.core.2.2.0.nupkg.sha512",
