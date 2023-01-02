@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Robust.Physics/0.77.0.2": {
+        "dependencies": {
+          "Robust.Shared.Maths": "0.77.0.2"
+        },
+        "runtime": {
+          "Robust.Physics.dll": {}
+        }
+      },
+      "Robust.Shared.Maths/0.77.0.2": {
+        "runtime": {
+          "Robust.Shared.Maths.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Robust.Physics/0.77.0.2": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Robust.Shared.Maths/0.77.0.2": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
