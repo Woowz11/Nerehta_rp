@@ -1,8 +1,8 @@
-using Serilog;
-using Serilog.Events;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Threading;
+using Serilog;
+using Serilog.Events;
 using SLogger = Serilog.Core.Logger;
 
 namespace Robust.Shared.Log

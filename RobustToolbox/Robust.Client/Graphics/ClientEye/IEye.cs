@@ -1,4 +1,4 @@
-using JetBrains.Annotations;
+﻿using JetBrains.Annotations;
 using Robust.Shared.Map;
 using Robust.Shared.Maths;
 
@@ -14,10 +14,6 @@ namespace Robust.Client.Graphics
         /// <summary>
         /// Should the black FoV effect be drawn for this eye?
         /// </summary>
-        ///
-
-        Vector2 Player_Position { get; set;}
-
         bool DrawFov { get; set; }
 
         /// <summary>

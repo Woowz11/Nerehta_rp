@@ -53,17 +53,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2022.1.0, )"
-            },
-            "Nett": {
-              "target": "Package",
-              "version": "[0.15.0, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -75,12 +64,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -137,12 +121,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -188,22 +167,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "Microsoft.EntityFrameworkCore.Design": {
-              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[6.0.5, )"
-            },
-            "Microsoft.EntityFrameworkCore.Sqlite.Core": {
-              "target": "Package",
-              "version": "[6.0.5, )"
-            },
-            "Npgsql.EntityFrameworkCore.PostgreSQL": {
-              "target": "Package",
-              "version": "[6.0.4, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -215,12 +178,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -279,13 +237,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2022.1.0, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -297,12 +248,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -355,12 +301,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -410,13 +351,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2022.1.0, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -428,12 +362,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -500,24 +429,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "Microsoft.NET.Test.Sdk": {
-              "target": "Package",
-              "version": "[17.2.0, )"
-            },
-            "NUnit": {
-              "target": "Package",
-              "version": "[3.13.3, )"
-            },
-            "NUnit.ConsoleRunner": {
-              "target": "Package",
-              "version": "[3.15.0, )"
-            },
-            "NUnit3TestAdapter": {
-              "target": "Package",
-              "version": "[4.2.1, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -529,12 +440,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -548,7 +454,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Avalonia.Base\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -588,12 +493,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -607,7 +507,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Lidgren.Network\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -652,7 +551,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -666,7 +565,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NetSerializer\\NetSerializer\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -711,7 +609,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -725,7 +623,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\OpenToolkit.GraphicsLibraryFramework\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -765,12 +662,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -784,7 +676,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Client\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -838,73 +729,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "DiscordRichPresence": {
-              "target": "Package",
-              "version": "[1.0.175, )"
-            },
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2021.3.0, )"
-            },
-            "JetBrains.Profiler.Api": {
-              "target": "Package",
-              "version": "[1.2.0, )"
-            },
-            "Microsoft.CodeAnalysis.CSharp.Features": {
-              "target": "Package",
-              "version": "[4.0.1, )"
-            },
-            "Microsoft.CodeAnalysis.CSharp.Scripting": {
-              "target": "Package",
-              "version": "[4.0.1, )"
-            },
-            "Microsoft.CodeAnalysis.CSharp.Workspaces": {
-              "target": "Package",
-              "version": "[4.0.1, )"
-            },
-            "Microsoft.Data.Sqlite.Core": {
-              "target": "Package",
-              "version": "[6.0.9, )"
-            },
-            "NVorbis": {
-              "target": "Package",
-              "version": "[0.10.1, )"
-            },
-            "OpenTK.OpenAL": {
-              "target": "Package",
-              "version": "[4.7.5, )"
-            },
-            "OpenToolkit.Graphics": {
-              "target": "Package",
-              "version": "[4.0.0-pre9.1, )"
-            },
-            "Robust.Natives": {
-              "target": "Package",
-              "version": "[0.1.1, )"
-            },
-            "SQLitePCLRaw.bundle_e_sqlite3": {
-              "target": "Package",
-              "version": "[2.1.2, )"
-            },
-            "SixLabors.ImageSharp": {
-              "target": "Package",
-              "version": "[2.1.3, )"
-            },
-            "SpaceWizards.NFluidsynth": {
-              "target": "Package",
-              "version": "[0.1.0, )"
-            },
-            "SpaceWizards.SharpFont": {
-              "target": "Package",
-              "version": "[1.0.1, )"
-            },
-            "TerraFX.Interop.Windows": {
-              "target": "Package",
-              "version": "[10.0.20348-rc2, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -916,12 +740,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -935,7 +754,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.LoaderApi\\Robust.LoaderApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -980,7 +798,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -994,7 +812,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Packaging\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1033,12 +850,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -1052,7 +864,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Physics\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1091,12 +902,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -1110,7 +916,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Server\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1153,45 +958,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2021.3.0, )"
-            },
-            "JetBrains.Profiler.Api": {
-              "target": "Package",
-              "version": "[1.2.0, )"
-            },
-            "Microsoft.Data.Sqlite.Core": {
-              "target": "Package",
-              "version": "[6.0.9, )"
-            },
-            "Microsoft.Extensions.Primitives": {
-              "target": "Package",
-              "version": "[6.0.0, )"
-            },
-            "SQLitePCLRaw.bundle_e_sqlite3": {
-              "target": "Package",
-              "version": "[2.1.2, )"
-            },
-            "Serilog.Sinks.Loki": {
-              "target": "Package",
-              "version": "[4.0.0-beta3, )"
-            },
-            "SpaceWizards.HttpListener": {
-              "target": "Package",
-              "version": "[0.1.0, )"
-            },
-            "prometheus-net": {
-              "target": "Package",
-              "version": "[4.1.1, )"
-            },
-            "prometheus-net.DotNetRuntime": {
-              "target": "Package",
-              "version": "[4.2.2, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -1203,12 +969,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -1222,7 +983,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared.Maths\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1246,13 +1006,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2021.3.0, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -1264,12 +1017,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -1283,7 +1031,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared.Scripting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1314,25 +1061,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2021.3.0, )"
-            },
-            "Microsoft.CodeAnalysis.CSharp.Features": {
-              "target": "Package",
-              "version": "[4.0.1, )"
-            },
-            "Microsoft.CodeAnalysis.CSharp.Scripting": {
-              "target": "Package",
-              "version": "[4.0.1, )"
-            },
-            "Microsoft.CodeAnalysis.CSharp.Workspaces": {
-              "target": "Package",
-              "version": "[4.0.1, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -1344,12 +1072,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -1363,7 +1086,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1400,65 +1122,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "JetBrains.Annotations": {
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[2021.3.0, )"
-            },
-            "Linguini.Bundle": {
-              "target": "Package",
-              "version": "[0.1.3, )"
-            },
-            "Microsoft.Extensions.ObjectPool": {
-              "target": "Package",
-              "version": "[6.0.2, )"
-            },
-            "Microsoft.ILVerification": {
-              "target": "Package",
-              "version": "[6.0.0, )"
-            },
-            "Microsoft.Win32.Registry": {
-              "target": "Package",
-              "version": "[5.0.0, )"
-            },
-            "Nett": {
-              "target": "Package",
-              "version": "[0.15.0, )"
-            },
-            "Pidgin": {
-              "target": "Package",
-              "version": "[2.5.0, )"
-            },
-            "Robust.Shared.AuthLib": {
-              "target": "Package",
-              "version": "[0.1.2, )"
-            },
-            "Serilog": {
-              "target": "Package",
-              "version": "[2.10.0, )"
-            },
-            "SharpZstd.Interop": {
-              "target": "Package",
-              "version": "[1.5.2-beta2, )"
-            },
-            "SixLabors.ImageSharp": {
-              "target": "Package",
-              "version": "[2.1.3, )"
-            },
-            "SpaceWizards.Sodium": {
-              "target": "Package",
-              "version": "[0.2.0, )"
-            },
-            "YamlDotNet": {
-              "target": "Package",
-              "version": "[12.0.0, )"
-            },
-            "prometheus-net": {
-              "target": "Package",
-              "version": "[4.1.1, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -1470,12 +1133,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     },
@@ -1489,7 +1147,6 @@
         "outputPath": "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\Robust.UnitTesting\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\RobustToolbox\\NuGet.Config",
           "C:\\Users\\woowz11\\Desktop\\NEREHTA_RP_2\\Nerehta_rp\\NuGet.Config",
           "C:\\Users\\woowz11\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -1532,52 +1189,6 @@
       "frameworks": {
         "net7.0": {
           "targetAlias": "net7.0",
-          "dependencies": {
-            "BenchmarkDotNet": {
-              "target": "Package",
-              "version": "[0.12.1, )"
-            },
-            "Castle.Core": {
-              "target": "Package",
-              "version": "[4.4.1, )"
-            },
-            "JetBrains.Annotations": {
-              "target": "Package",
-              "version": "[2021.3.0, )"
-            },
-            "Microsoft.CodeCoverage": {
-              "target": "Package",
-              "version": "[17.0.0, )"
-            },
-            "Microsoft.DotNet.RemoteExecutor": {
-              "target": "Package",
-              "version": "[6.0.0-beta.20562.2, )"
-            },
-            "Microsoft.NET.Test.Sdk": {
-              "target": "Package",
-              "version": "[17.0.0, )"
-            },
-            "Moq": {
-              "target": "Package",
-              "version": "[4.16.1, )"
-            },
-            "NUnit": {
-              "target": "Package",
-              "version": "[3.13.2, )"
-            },
-            "NUnit.Analyzers": {
-              "target": "Package",
-              "version": "[3.3.0, )"
-            },
-            "NUnit.ConsoleRunner": {
-              "target": "Package",
-              "version": "[3.15.0, )"
-            },
-            "NUnit3TestAdapter": {
-              "target": "Package",
-              "version": "[4.2.1, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
@@ -1589,12 +1200,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.101\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\6.0.404\\RuntimeIdentifierGraph.json"
         }
       }
     }

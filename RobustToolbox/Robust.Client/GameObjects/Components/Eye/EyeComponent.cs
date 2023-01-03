@@ -1,5 +1,4 @@
 using Robust.Client.Graphics;
-using Robust.Client.Input;
 using Robust.Shared.GameObjects;
 using Robust.Shared.IoC;
 using Robust.Shared.Map;
@@ -14,12 +13,9 @@ namespace Robust.Client.GameObjects
     {
         [Dependency] private readonly IEyeManager _eyeManager = default!;
         [Dependency] private readonly IEntityManager _entityManager = default!;
-        [Dependency] private readonly IInputManager _inputManager = default!;
 
         [ViewVariables]
         private Eye? _eye = default!;
-
-        private Vector2 Position_Eye_Save;
 
         // Horrible hack to get around ordering issues.
         private bool _setCurrentOnInitialize;
@@ -184,11 +180,7 @@ namespace Robust.Client.GameObjects
                 Target = null;
             }
 
-            var Position_Player = xform.MapPosition.Position;
-            _eye._Player_Position = Position_Player;
-            var Position_Cursor = _eyeManager.ScreenToMap(_inputManager.MouseScreenPosition).Position;
-            if (_eyeManager.ScreenToMap(_inputManager.MouseScreenPosition).Position == Vector2.Zero) { Position_Cursor = Position_Eye_Save; } else { Position_Eye_Save = Position_Cursor; }
-            _eye.Position = new MapCoordinates(Vector2.Lerp(Position_Player, Position_Cursor, 0.25f), xform.MapPosition.MapId);
+            _eye.Position = xform.MapPosition;
         }
     }
 }
