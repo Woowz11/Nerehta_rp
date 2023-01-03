@@ -1,7 +1,5 @@
-using System;
-using System.Collections.Generic;
-using System.Buffers;
 using OpenToolkit.Graphics.OpenGL4;
+using Robust.Client.ComponentTrees;
 using Robust.Client.GameObjects;
 using Robust.Client.ResourceManagement;
 using Robust.Shared;
@@ -11,11 +9,14 @@ using Robust.Shared.Log;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Maths;
+using Robust.Shared.Physics;
+using System;
+using Robust.Client.Console;
+using System.Buffers;
+using System.Collections.Generic;
+using static Robust.Shared.GameObjects.OccluderComponent;
 using OGLTextureWrapMode = OpenToolkit.Graphics.OpenGL.TextureWrapMode;
 using TKStencilOp = OpenToolkit.Graphics.OpenGL4.StencilOp;
-using Robust.Shared.Physics;
-using Robust.Client.ComponentTrees;
-using static Robust.Shared.GameObjects.OccluderComponent;
 
 namespace Robust.Client.Graphics.Clyde
 {
@@ -26,6 +27,8 @@ namespace Robust.Client.Graphics.Clyde
 
     internal partial class Clyde
     {
+
+
         // Horizontal width, in pixels, of the shadow maps used to render regular lights.
         private const int ShadowMapSize = 512;
 
@@ -231,12 +234,12 @@ namespace Robust.Client.Graphics.Clyde
                 GL.CullFace(CullFaceMode.Back);
                 CheckGlError();
 
-                DrawOcclusionDepth(eye.Position.Position, _fovRenderTarget.Size.X, maxDist, 0);
+                DrawOcclusionDepth(eye.Player_Position, _fovRenderTarget.Size.X, maxDist, 0);
 
                 GL.CullFace(CullFaceMode.Front);
                 CheckGlError();
 
-                DrawOcclusionDepth(eye.Position.Position, _fovRenderTarget.Size.X, maxDist, 1);
+                DrawOcclusionDepth(eye.Player_Position, _fovRenderTarget.Size.X, maxDist, 1);
             }
 
             FinalizeDepthDraw();
@@ -472,6 +475,7 @@ namespace Robust.Client.Graphics.Clyde
 
                     if (lastColor != component.Color)
                     {
+                        
                         lastColor = component.Color;
                         lightShader.SetUniformMaybe("lightColor", lastColor);
                     }
@@ -482,9 +486,14 @@ namespace Robust.Client.Graphics.Clyde
                         lightShader.SetUniformMaybe("lightSoftness", lastSoftness);
                     }
 
-                    lightShader.SetUniformMaybe("lightCenter", lightPos);
+                    var lightpos_lightShader = lightPos;
+                    //Logger.DebugS("[--Nerehta--]",lightPos.ToString()+" =? "+eye.Position.Position.ToString());
+                   // if (lightPos == eye.Position.Position) { lightpos_lightShader = lightPos + new Vector2(0, 5); }
+                    lightShader.SetUniformMaybe("lightCenter", lightpos_lightShader);
                     lightShader.SetUniformMaybe("lightIndex",
                         component.CastShadows ? (i + 0.5f) / ShadowTexture.Height : -1);
+
+                   Logger.DebugS("[--Nerehta--]","Light["+i+"] Radius="+lastRange.ToString()+" Power="+lastPower.ToString()+" Color="+lastColor.ToString()+" Softness="+lastSoftness.ToString()+" Center="+lightpos_lightShader.ToString());
 
                     var offset = new Vector2(component.Radius, component.Radius);
 
@@ -813,7 +822,7 @@ namespace Robust.Client.Graphics.Clyde
 
             fovShader.SetUniformTextureMaybe(UniIMainTexture, TextureUnit.Texture0);
 
-            FovSetTransformAndBlit(viewport, eye.Position.Position, fovShader);
+            FovSetTransformAndBlit(viewport, eye.Player_Position , fovShader);
 
             GL.StencilMask(0x00);
             GL.Disable(EnableCap.StencilTest);
@@ -856,7 +865,7 @@ namespace Robust.Client.Graphics.Clyde
             GL.StencilOp(TKStencilOp.Keep, TKStencilOp.Keep, TKStencilOp.Replace);
             CheckGlError();
 
-            FovSetTransformAndBlit(viewport, eye.Position.Position, fovShader);
+            FovSetTransformAndBlit(viewport, eye.Player_Position, fovShader);
 
             if (_hasGLSamplerObjects)
             {

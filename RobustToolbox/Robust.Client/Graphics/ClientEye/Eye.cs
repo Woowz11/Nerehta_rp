@@ -10,6 +10,7 @@ namespace Robust.Client.Graphics
     [Virtual]
     public class Eye : IEye
     {
+        public Vector2 _Player_Position;
         private Vector2 _scale = Vector2.One/2f;
         private Angle _rotation = Angle.Zero;
         private MapCoordinates _coords;
@@ -35,6 +36,13 @@ namespace Robust.Client.Graphics
         {
             get => _rotation;
             set => _rotation = value;
+        }
+
+        [ViewVariables(VVAccess.ReadWrite)]
+        public Vector2 Player_Position
+        {
+            get => _Player_Position;
+            set => _Player_Position = value;
         }
 
         /// <inheritdoc />

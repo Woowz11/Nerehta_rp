@@ -1,4 +1,4 @@
-﻿using Serilog.Events;
+using Serilog.Events;
 
 namespace Robust.Shared.Log
 {
@@ -36,6 +36,6 @@ namespace Robust.Shared.Log
         /// <summary>
         ///     Errors that are REALLY BAD and break EVERYTHING.
         /// </summary>
-        Fatal = LogEventLevel.Fatal
+        Fatal = LogEventLevel.Fatal,
     }
 }
