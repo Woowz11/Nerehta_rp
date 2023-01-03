@@ -1,5 +1,6 @@
 using OpenToolkit.Graphics.OpenGL4;
 using Robust.Client.ComponentTrees;
+using Robust.Client.Console;
 using Robust.Client.GameObjects;
 using Robust.Client.ResourceManagement;
 using Robust.Shared;
@@ -11,7 +12,6 @@ using Robust.Shared.Map.Components;
 using Robust.Shared.Maths;
 using Robust.Shared.Physics;
 using System;
-using Robust.Client.Console;
 using System.Buffers;
 using System.Collections.Generic;
 using static Robust.Shared.GameObjects.OccluderComponent;
@@ -475,7 +475,7 @@ namespace Robust.Client.Graphics.Clyde
 
                     if (lastColor != component.Color)
                     {
-                        
+
                         lastColor = component.Color;
                         lightShader.SetUniformMaybe("lightColor", lastColor);
                     }
@@ -487,13 +487,9 @@ namespace Robust.Client.Graphics.Clyde
                     }
 
                     var lightpos_lightShader = lightPos;
-                    //Logger.DebugS("[--Nerehta--]",lightPos.ToString()+" =? "+eye.Position.Position.ToString());
-                   // if (lightPos == eye.Position.Position) { lightpos_lightShader = lightPos + new Vector2(0, 5); }
                     lightShader.SetUniformMaybe("lightCenter", lightpos_lightShader);
                     lightShader.SetUniformMaybe("lightIndex",
                         component.CastShadows ? (i + 0.5f) / ShadowTexture.Height : -1);
-
-                   Logger.DebugS("[--Nerehta--]","Light["+i+"] Radius="+lastRange.ToString()+" Power="+lastPower.ToString()+" Color="+lastColor.ToString()+" Softness="+lastSoftness.ToString()+" Center="+lightpos_lightShader.ToString());
 
                     var offset = new Vector2(component.Radius, component.Radius);
 
@@ -822,7 +818,7 @@ namespace Robust.Client.Graphics.Clyde
 
             fovShader.SetUniformTextureMaybe(UniIMainTexture, TextureUnit.Texture0);
 
-            FovSetTransformAndBlit(viewport, eye.Player_Position , fovShader);
+            FovSetTransformAndBlit(viewport, eye.Player_Position, fovShader);
 
             GL.StencilMask(0x00);
             GL.Disable(EnableCap.StencilTest);

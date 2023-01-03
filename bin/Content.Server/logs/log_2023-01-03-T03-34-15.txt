@@ -1,0 +1,127 @@
+2023-01-03T15:34:15.5012595+03:00 [INFO] srv: Name: [Full RU][LRP][18+][В разработке] Нерехта Рп
+2023-01-03T15:34:15.5079092+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-03T15:34:15.5081030+03:00 [INFO] srv: Max players: 256
+2023-01-03T15:34:16.6329932+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-03T15:34:16.6878502+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-03T15:34:16.6889406+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-03T15:34:22.3759168+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-03T15:34:29.4506584+03:00 [INFO] ticker: Restarting round!
+2023-01-03T15:34:29.6637841+03:00 [INFO] hub: hub.server_url unset. Trying to determine IP address automatically...
+2023-01-03T15:34:30.5910104+03:00 [WARN] cfg: Unknown CVar found (typo in config?): "game.maxcharacterslost"
+2023-01-03T15:34:31.0207912+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-03T15:34:31.0351340+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-03T15:34:31.0528225+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-03T15:34:31.0552435+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-03T15:34:31.0553377+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-03T15:34:31.0553745+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-03T15:34:31.0554082+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-03T15:34:31.0554525+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-03T15:34:31.0555195+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-03T15:34:31.0564221+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-03T15:34:31.0564727+03:00 [INFO] net: "::": "Network thread started"
+2023-01-03T15:34:31.5294473+03:00 [INFO] hub: Guessed server address to be "ss14://46.237.57.21:1212/"
+2023-01-03T15:34:32.2856283+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:47302
+2023-01-03T15:34:32.7054005+03:00 [INFO] hub: Successfully advertised to hub with address "ss14://46.237.57.21:1212/"
+2023-01-03T15:34:36.7577231+03:00 [INFO] statushost.http: GET /status from 95.47.162.190:62171
+2023-01-03T15:34:37.5570977+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:51233
+2023-01-03T15:34:37.7862659+03:00 [INFO] statushost.http: GET /status from 188.243.201.143:49788
+2023-01-03T15:34:39.2679509+03:00 [INFO] statushost.http: GET /info from 95.47.162.190:62171
+2023-01-03T15:34:44.9094622+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:51335
+2023-01-03T15:34:46.6336366+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-03T15:34:49.9342372+03:00 [INFO] statushost.http: GET /status from 2.132.85.59:22012
+2023-01-03T15:34:49.9342408+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:51413
+2023-01-03T15:34:49.9344373+03:00 [INFO] statushost.http: GET /status from 194.247.185.7:57332
+2023-01-03T15:34:49.9758067+03:00 [INFO] statushost.http: GET /status from 136.244.104.148:56222
+2023-01-03T15:34:50.8050959+03:00 [INFO] statushost.acz: StatusHost synthesized client manifest in 11530.3065 ms!
+2023-01-03T15:34:51.6478306+03:00 [INFO] statushost.http: GET /manifest.txt from 95.47.162.190:62171
+2023-01-03T15:34:52.0979320+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:51438
+2023-01-03T15:34:53.6841795+03:00 [INFO] statushost.http: GET /status from 62.118.72.69:27153
+2023-01-03T15:34:57.3621738+03:00 [INFO] statushost.http: GET /status from 77.222.96.156:50828
+2023-01-03T15:34:57.5989809+03:00 [INFO] statushost.http: GET /status from 145.255.172.141:64194
+2023-01-03T15:34:57.9099787+03:00 [INFO] statushost.http: GET /status from 213.24.126.153:21281
+2023-01-03T15:34:59.2831188+03:00 [INFO] statushost.http: GET /status from 213.24.126.153:21281
+2023-01-03T15:34:59.6132489+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:51438
+2023-01-03T15:34:59.8245202+03:00 [INFO] statushost.http: OPTIONS /download from 95.47.162.190:62171
+2023-01-03T15:35:00.0874802+03:00 [INFO] statushost.http: POST /download from 95.47.162.190:62171
+2023-01-03T15:35:01.8332347+03:00 [INFO] statushost.http: GET /status from 81.200.11.35:63133
+2023-01-03T15:35:14.9290579+03:00 [INFO] statushost.http: GET /status from 92.37.142.41:13314
+2023-01-03T15:35:20.9076044+03:00 [INFO] statushost.http: GET /status from 89.149.87.177:58777
+2023-01-03T15:35:21.2567815+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:52050
+2023-01-03T15:35:21.8405638+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60594
+2023-01-03T15:35:22.4167756+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60615
+2023-01-03T15:35:23.1859813+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60615
+2023-01-03T15:35:23.7655024+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60636
+2023-01-03T15:35:25.6799779+03:00 [INFO] statushost.http: GET /status from 94.25.239.179:1948
+2023-01-03T15:35:25.7629128+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60636
+2023-01-03T15:35:26.3520806+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60636
+2023-01-03T15:35:31.5318047+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:48092
+2023-01-03T15:35:31.5558310+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:48234
+2023-01-03T15:35:31.6903232+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60917
+2023-01-03T15:35:34.0122938+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:60917
+2023-01-03T15:35:34.1773252+03:00 [INFO] statushost.http: GET /status from 94.25.239.179:1948
+2023-01-03T15:35:34.2279083+03:00 [INFO] statushost.http: GET /status from 78.85.5.16:1094
+2023-01-03T15:35:35.0098663+03:00 [INFO] statushost.http: GET /status from 94.25.239.179:1948
+2023-01-03T15:35:35.7903266+03:00 [INFO] statushost.http: GET /status from 94.25.239.179:4575
+2023-01-03T15:35:36.0699816+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61015
+2023-01-03T15:35:36.1803473+03:00 [INFO] statushost.http: GET /status from 2.132.85.59:21567
+2023-01-03T15:35:36.3584610+03:00 [INFO] statushost.http: GET /status from 94.25.239.179:2979
+2023-01-03T15:35:36.7483382+03:00 [INFO] statushost.http: GET /status from 178.34.158.61:40240
+2023-01-03T15:35:37.0977886+03:00 [INFO] statushost.http: GET /status from 89.113.102.74:61434
+2023-01-03T15:35:38.0989554+03:00 [INFO] statushost.http: GET /status from 5.44.169.86:53762
+2023-01-03T15:35:38.6307265+03:00 [INFO] statushost.http: GET /status from 178.34.158.61:40240
+2023-01-03T15:35:39.0236802+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61015
+2023-01-03T15:35:40.4531981+03:00 [INFO] statushost.http: GET /status from 2.132.85.59:21567
+2023-01-03T15:35:40.5986159+03:00 [INFO] statushost.http: GET /status from 78.85.5.16:1094
+2023-01-03T15:35:41.4760296+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61015
+2023-01-03T15:35:41.6440043+03:00 [INFO] statushost.http: GET /status from 213.24.126.153:21323
+2023-01-03T15:35:42.8609432+03:00 [INFO] statushost.http: GET /status from 176.59.128.183:43317
+2023-01-03T15:35:43.4471275+03:00 [INFO] statushost.http: GET /status from 213.24.126.153:21323
+2023-01-03T15:35:43.9037445+03:00 [INFO] statushost.http: GET /status from 95.31.174.65:15016
+2023-01-03T15:35:46.0377120+03:00 [INFO] statushost.http: GET /status from 5.227.24.184:53301
+2023-01-03T15:35:46.0631161+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61486
+2023-01-03T15:35:46.3760339+03:00 [INFO] statushost.http: GET /status from 85.192.188.13:8252
+2023-01-03T15:35:52.9578479+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61486
+2023-01-03T15:35:53.8165236+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-03T15:35:54.4218915+03:00 [INFO] statushost.http: GET /status from 176.59.128.183:43317
+2023-01-03T15:35:57.1504608+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61748
+2023-01-03T15:36:00.0682042+03:00 [INFO] statushost.http: GET /status from 37.29.40.42:25884
+2023-01-03T15:36:00.9081329+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61889
+2023-01-03T15:36:02.0821233+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:61889
+2023-01-03T15:36:04.6055257+03:00 [INFO] net: "0.0.0.0": "Initiated average roundtrip time to 264,92 ms Remote time is: 43,625237213378895"
+2023-01-03T15:36:04.7379427+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:62024
+2023-01-03T15:36:05.4086191+03:00 [INFO] statushost.http: GET /status from 128.75.241.150:56575
+2023-01-03T15:36:05.5761242+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:62024
+2023-01-03T15:36:06.8427443+03:00 [INFO] net: Approved "95.47.162.190:49506" with username "IgorApelsinski" user ID "6e9396c3-4184-46e0-8bbb-1d2385239b00" into the server
+2023-01-03T15:36:06.8478332+03:00 [INFO] net: Sending message name string table to 95.47.162.190.
+2023-01-03T15:36:07.6575884+03:00 [INFO] statushost.http: GET /status from 83.234.120.7:64330
+2023-01-03T15:36:09.3595796+03:00 [INFO] net: "95.47.162.190:49506": Connected
+2023-01-03T15:36:09.3671098+03:00 [INFO] cfg: 95.47.162.190:49506/6e9396c3-4184-46e0-8bbb-1d2385239b00: Sending server info...
+2023-01-03T15:36:09.4392230+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-03T15:36:09.8477403+03:00 [INFO] statushost.http: GET /status from 88.103.226.77:21648
+2023-01-03T15:36:10.4728245+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -13, msgT: 0, cT: 13, player: IgorApelsinski
+2023-01-03T15:36:11.9301309+03:00 [INFO] statushost.http: GET /status from 46.236.129.244:53903
+2023-01-03T15:36:13.1788315+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:62024
+2023-01-03T15:36:14.0819030+03:00 [INFO] statushost.http: GET /status from 45.136.246.107:57507
+2023-01-03T15:36:14.7833772+03:00 [INFO] statushost.http: GET /status from 176.59.128.183:46186
+2023-01-03T15:36:15.0784631+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:62024
+2023-01-03T15:36:16.7683058+03:00 [INFO] statushost.http: GET /status from 46.251.199.68:49210
+2023-01-03T15:36:17.1344217+03:00 [INFO] statushost.http: GET /status from 45.136.246.107:57507
+2023-01-03T15:36:18.0991617+03:00 [INFO] con: IgorApelsinski:toggleready False
+2023-01-03T15:36:19.0447675+03:00 [INFO] statushost.http: GET /status from 37.122.44.127:49372
+2023-01-03T15:36:19.4361929+03:00 [INFO] statushost.http: GET /status from 109.110.67.227:23833
+2023-01-03T15:36:21.5256494+03:00 [INFO] statushost.http: GET /status from 109.110.67.227:23833
+2023-01-03T15:36:23.3631296+03:00 [INFO] statushost.http: GET /status from 46.236.129.244:53903
+2023-01-03T15:36:24.2593533+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:62235
+2023-01-03T15:36:25.5920496+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:62235
+2023-01-03T15:36:26.0979715+03:00 [INFO] con: IgorApelsinski:toggleready False
+2023-01-03T15:36:28.5225541+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-03T15:36:31.5433336+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:49378
+2023-01-03T15:36:31.5472996+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:49466
+2023-01-03T15:36:31.8450682+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:50666
+2023-01-03T15:36:31.9104184+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:49572
+2023-01-03T15:36:32.2331247+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:50686
+2023-01-03T15:36:33.7759055+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:50741
+2023-01-03T15:36:34.2652583+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:50768
+2023-01-03T15:36:34.2683058+03:00 [INFO] con: IgorApelsinski:toggleready False
+2023-01-03T15:36:34.6703923+03:00 [INFO] statushost.http: GET /status from 178.170.253.17:50782
+2023-01-03T15:36:34.7736144+03:00 [INFO] statushost.http: GET /status from 94.103.232.63:63580
