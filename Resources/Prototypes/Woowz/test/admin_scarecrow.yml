@@ -1,0 +1,50 @@
+- type: entity
+  parent: BaseItem
+  id: WoowzAdminScarecrow
+  name: admin scarecrow
+  components:
+  - type: Sprite
+    sprite: Woowz/Test/adminscarecrow.rsi
+    state: icon
+  - type: Item
+    sprite: Woowz/Test/adminscarecrow.rsi
+  - type: ItemCooldown
+  - type: EmitSoundOnUse
+    sound: /Audio/Effects/adminhelp.ogg
+  - type: UseDelay
+    delay: 4.0
+
+- type: entity
+  parent: BaseItem
+  id: WoowzAdminScarecrowFake
+  name: admin scarecrow
+  components:
+  - type: Sprite
+    sprite: Woowz/Test/adminscarecrow.rsi
+    state: icon
+  - type: Item
+    sprite: Woowz/Test/adminscarecrow.rsi
+  - type: OnUseTimerTrigger
+    delay: 5
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 20000
+    intensitySlope: 5
+    maxIntensity: 50
+  - type: ExplodeOnTrigger
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:TriggerBehavior
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Appearance
+    visuals:
+    - type: TimerTriggerVisualizer
+
+

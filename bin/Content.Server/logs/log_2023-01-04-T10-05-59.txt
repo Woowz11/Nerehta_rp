@@ -1,0 +1,36 @@
+2023-01-04T22:05:59.8026599+03:00 [INFO] srv: Name: [Full RU][LRP][18+][В разработке] Нерехта Рп
+2023-01-04T22:05:59.8096207+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-04T22:05:59.8097898+03:00 [INFO] srv: Max players: 256
+2023-01-04T22:06:00.8614259+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-04T22:06:00.9146514+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-04T22:06:00.9158303+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-04T22:06:06.8282353+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-04T22:06:11.6014904+03:00 [INFO] ticker: Restarting round!
+2023-01-04T22:06:11.7697902+03:00 [INFO] hub: hub.server_url unset. Trying to determine IP address automatically...
+2023-01-04T22:06:12.2076341+03:00 [INFO] statushost.http: GET /status from 213.108.148.33:59872
+2023-01-04T22:06:12.3604485+03:00 [WARN] cfg: Unknown CVar found (typo in config?): "game.maxcharacterslost"
+2023-01-04T22:06:12.6881169+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-04T22:06:12.7042925+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-04T22:06:12.7062031+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-04T22:06:12.7065150+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-04T22:06:12.7065683+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-04T22:06:12.7066891+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-04T22:06:12.7067417+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-04T22:06:12.7074937+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-04T22:06:12.7088926+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-04T22:06:12.7090241+03:00 [INFO] net: "::": "Network thread started"
+2023-01-04T22:06:13.4152720+03:00 [INFO] hub: Guessed server address to be "ss14://46.237.57.21:1212/"
+2023-01-04T22:06:13.6609505+03:00 [INFO] statushost.http: GET /status from 138.199.54.59:61329
+2023-01-04T22:06:13.9009831+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:39522
+2023-01-04T22:06:14.1853919+03:00 [INFO] hub: Successfully advertised to hub with address "ss14://46.237.57.21:1212/"
+2023-01-04T22:06:14.4471621+03:00 [INFO] statushost.http: GET /status from 69.74.43.211:58611
+2023-01-04T22:06:16.2259193+03:00 [INFO] statushost.http: GET /status from 80.91.24.172:12265
+2023-01-04T22:06:17.5381091+03:00 [INFO] statushost.http: GET /status from 95.78.14.74:58265
+2023-01-04T22:06:18.8061272+03:00 [INFO] statushost.http: GET /status from 178.46.209.246:2303
+2023-01-04T22:06:24.0012284+03:00 [INFO] statushost.http: GET /status from 176.59.7.186:62265
+2023-01-04T22:06:24.7821302+03:00 [INFO] statushost.http: GET /status from 85.174.199.147:9043
+2023-01-04T22:06:25.0353137+03:00 [INFO] statushost.http: GET /status from 176.59.49.9:61925
+2023-01-04T22:06:29.6929389+03:00 [INFO] statushost.http: GET /status from 85.174.199.147:9043
+2023-01-04T22:06:33.0493554+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:39878
+2023-01-04T22:06:33.0607701+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:39844
+2023-01-04T22:06:42.7430790+03:00 [INFO] statushost.http: GET /status from 93.171.173.34:51163

@@ -10,7 +10,7 @@
   canCrowbar: true
   footstepSounds:
     collection: FootstepFloor
-  friction: 0.30
+  friction: 0.40
   itemDrop: FloorTileItemSteel
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -27,7 +27,7 @@
   canCrowbar: true
   footstepSounds:
     collection: FootstepFloor
-  friction: 0.30
+  friction: 0.40
   itemDrop: FloorTileItemSteel
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -61,7 +61,7 @@
   canCrowbar: true
   footstepSounds:
     collection: FootstepFloor
-  friction: 0.30
+  friction: 0.40
   itemDrop: FloorTileItemSteel
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -95,7 +95,7 @@
   canCrowbar: true
   footstepSounds:
     collection: FootstepTile
-  friction: 0.25
+  friction: 0.4
   itemDrop: FloorTileItemSteel
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -146,7 +146,7 @@
   canCrowbar: true
   footstepSounds:
     collection: FootstepTile
-  friction: 0.25
+  friction: 0.40
   itemDrop: FloorTileItemSteel
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -182,7 +182,7 @@
     collection: FootstepWood
   barestepSounds:
     collection: BarestepWood
-  friction: 0.30
+  friction: 0.60
   itemDrop: FloorTileItemWood
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -591,13 +591,15 @@
   id: FloorSteelDirty
   name: tiles-dirty-steel-floor
   sprite: /Textures/Tiles/steel_dirty.png
+  variants: 4
+  placementVariants: [0, 1, 2, 3]
   baseTurfs:
   - Plating
   isSubfloor: false
   canCrowbar: true
   footstepSounds:
     collection: FootstepPlating
-  friction: 0.30
+  friction: 0.50
   itemDrop: FloorTileItemDirty
   thermalConductivity: 0.04
   heatCapacity: 10000
@@ -1387,7 +1389,7 @@
     collection: FootstepWood
   barestepSounds:
     collection: BarestepWood
-  friction: 0.30
+  friction: 0.60
   itemDrop: FloorTileItemWoodPattern
   thermalConductivity: 0.04
   heatCapacity: 10000

@@ -1,0 +1,47 @@
+2023-01-04T11:21:36.8605620+03:00 [INFO] srv: Name: [Full RU][LRP][18+][В разработке] Нерехта Рп
+2023-01-04T11:21:36.8679308+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-04T11:21:36.8684092+03:00 [INFO] srv: Max players: 256
+2023-01-04T11:21:38.4152481+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-04T11:21:38.4893153+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-04T11:21:38.5050046+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-04T11:21:45.0437051+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-04T11:21:58.5011224+03:00 [INFO] ticker: Restarting round!
+2023-01-04T11:21:58.7175233+03:00 [INFO] hub: hub.server_url unset. Trying to determine IP address automatically...
+2023-01-04T11:21:59.4201296+03:00 [WARN] cfg: Unknown CVar found (typo in config?): "game.maxcharacterslost"
+2023-01-04T11:21:59.5458615+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-04T11:21:59.5532230+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-04T11:21:59.5676832+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-04T11:21:59.5693980+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-04T11:21:59.5694516+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-04T11:21:59.5694887+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-04T11:21:59.5695187+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-04T11:21:59.5695518+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-04T11:21:59.5695797+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-04T11:21:59.5706280+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-04T11:21:59.5706744+03:00 [INFO] net: "::": "Network thread started"
+2023-01-04T11:22:00.4017560+03:00 [INFO] hub: Guessed server address to be "ss14://46.237.57.21:1212/"
+2023-01-04T11:22:01.0012272+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:52600
+2023-01-04T11:22:01.3229774+03:00 [INFO] hub: Successfully advertised to hub with address "ss14://46.237.57.21:1212/"
+2023-01-04T11:22:10.3531672+03:00 [INFO] statushost.http: GET /status from 188.187.184.36:45755
+2023-01-04T11:22:10.6989521+03:00 [INFO] statushost.http: GET /status from 178.214.247.97:5456
+2023-01-04T11:22:15.3459043+03:00 [INFO] statushost.http: GET /status from 217.66.27.42:49895
+2023-01-04T11:22:15.5367182+03:00 [INFO] statushost.http: GET /status from 185.184.233.52:5536
+2023-01-04T11:22:17.2522036+03:00 [INFO] statushost.http: GET /status from 178.155.32.14:52482
+2023-01-04T11:22:17.4245974+03:00 [INFO] statushost.http: GET /status from 178.214.247.97:5456
+2023-01-04T11:22:17.9746402+03:00 [INFO] statushost.http: GET /status from 178.155.32.14:52502
+2023-01-04T11:22:18.6040211+03:00 [INFO] statushost.http: GET /status from 82.149.135.129:54198
+2023-01-04T11:22:18.9474296+03:00 [INFO] statushost.http: GET /status from 178.155.32.14:52502
+2023-01-04T11:22:19.6042652+03:00 [INFO] statushost.http: GET /status from 128.68.70.113:63991
+2023-01-04T11:22:20.9391317+03:00 [INFO] statushost.http: GET /status from 128.68.70.113:63991
+2023-01-04T11:22:21.2583086+03:00 [INFO] statushost.http: GET /status from 217.66.27.42:49895
+2023-01-04T11:22:31.0186361+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:52910
+2023-01-04T11:22:31.0391250+03:00 [INFO] statushost.http: GET /status from 104.243.33.183:53056
+2023-01-04T11:22:32.8508212+03:00 [INFO] statushost.http: GET /status from 94.245.132.89:12478
+2023-01-04T11:22:42.8496080+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-04T11:22:45.2784484+03:00 [INFO] statushost.http: GET /status from 178.74.72.148:51294
+2023-01-04T11:22:49.9151395+03:00 [INFO] statushost.http: GET /status from 77.43.237.27:61226
+2023-01-04T11:22:53.4472711+03:00 [INFO] statushost.http: GET /status from 185.184.233.52:5579
+2023-01-04T11:23:01.4219507+03:00 [INFO] statushost.http: GET /status from 37.29.41.220:23798
+2023-01-04T11:23:04.2687705+03:00 [INFO] statushost.http: GET /status from 94.29.10.214:2969
+2023-01-04T11:23:04.4408573+03:00 [INFO] statushost.http: GET /status from 77.34.133.153:57392
+2023-01-04T11:23:07.9751677+03:00 [INFO] srv: ProcessExited, shutting down...

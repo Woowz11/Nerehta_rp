@@ -225,7 +225,7 @@ namespace Robust.Client.Graphics.Clyde
             if (eye.DrawFov)
             {
 
-			Logger.DebugS("[--Nerehta--]","TEST");
+			//Logger.DebugS("[--Nerehta--]","TEST");
 
                 // Calculate maximum distance for the projection based on screen size.
                 var screenSizeCut = viewport.Size / EyeManager.PixelsPerMeter;
