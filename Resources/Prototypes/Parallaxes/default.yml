@@ -4,7 +4,7 @@
     - texture:
         !type:ImageParallaxTextureSource
         path: "/Textures/Parallaxes/layer1.png"
-      slowness: 0.95
+      slowness: 0.9995
       scale: "1, 1"
   layersLQ:
     - texture:

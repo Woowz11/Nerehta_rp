@@ -1,7 +1,7 @@
 {
 	"version": 1,
 	"license": "CC-BY-SA-3.0",
-	"copyright": "Taken from https://github.com/Citadel-Station-13/Citadel-Station-13/blob/971ddef989f7f4f365a714ef3d4df5dea2d53d9a/icons/mob/dam_mob.dmi",
+	"copyright": "By Woowz11",
 	"size": {"x": 32, "y": 32},
 	"states": [
 		{"name": "Head_Brute_20", "directions": 4},

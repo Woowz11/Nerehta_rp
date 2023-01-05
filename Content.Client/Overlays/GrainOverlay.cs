@@ -24,7 +24,7 @@ public sealed class GrainOverlay : Overlay
 
     protected override bool BeforeDraw(in OverlayDrawArgs args)
     {
-        return base.BeforeDraw(in args); //&& _cfg.GetCVar(CCVars.FilmGrain);
+        return true;//base.BeforeDraw(in args); //&& _cfg.GetCVar(CCVars.FilmGrain);
     }
 
     protected override void Draw(in OverlayDrawArgs args)

@@ -26,11 +26,15 @@
     sprite: Woowz/Test/adminscarecrow.rsi
   - type: OnUseTimerTrigger
     delay: 5
+    initialBeepDelay: 10
+    beepSound: /Audio/Effects/adminhelp.ogg
+
   - type: Explosive
-    explosionType: Default
-    totalIntensity: 20000
+    explosionType: DefaultHeat
+    totalIntensity: 500
     intensitySlope: 5
     maxIntensity: 50
+    canCreateVacuum: false
   - type: ExplodeOnTrigger
   - type: Damageable
     damageContainer: Inorganic
@@ -38,7 +42,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 50
+        damage: 200
       behaviors:
       - !type:TriggerBehavior
       - !type:DoActsBehavior
