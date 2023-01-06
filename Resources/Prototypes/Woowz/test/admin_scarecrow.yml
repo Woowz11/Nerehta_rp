@@ -28,7 +28,8 @@
     delay: 5
     initialBeepDelay: 10
     beepSound: /Audio/Effects/adminhelp.ogg
-
+    startOnStick: true
+    canToggleStartOnStick: true
   - type: Explosive
     explosionType: DefaultHeat
     totalIntensity: 500

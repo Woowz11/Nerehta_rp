@@ -1,7 +1,7 @@
 ent-WoowzAdminScarecrow = админ пугалка
-    .desc = { "Тудутуду..." }
+    .desc = Тудутуду...
     .suffix = { "" }
 
-ent-WoowzAdminScarecrowFake = админ пугалка [Взрывающая]
-    .desc = { "Тудутуду..." }
-    .suffix = { "" }
+ent-WoowzAdminScarecrowFake = админ пугалка
+    .desc = Тудутуду...
+    .suffix = Взрывающая
