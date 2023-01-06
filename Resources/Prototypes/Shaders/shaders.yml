@@ -4,6 +4,11 @@
   path: "/Textures/Shaders/circle_mask.swsl"
 
 - type: shader
+  id: Grain
+  kind: source
+  path: "/Textures/Shaders/grain.swsl"
+
+- type: shader
   id: GradientCircleMask
   kind: source
   path: "/Textures/Shaders/gradient_circle_mask.swsl"

@@ -1,0 +1,47 @@
+2023-01-06T19:31:42.1158274+03:00 [INFO] srv: Name: Нерехта Рп ------ [RU][LRP][18+][В разработке]
+2023-01-06T19:31:42.1235723+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-06T19:31:42.1239012+03:00 [INFO] srv: Max players: 256
+2023-01-06T19:31:43.1266755+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-06T19:31:43.1870372+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-06T19:31:43.1882018+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-06T19:31:49.4674861+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-06T19:31:53.7080728+03:00 [INFO] ticker: Restarting round!
+2023-01-06T19:31:53.7418383+03:00 [INFO] ticker: Starting round!
+2023-01-06T19:31:53.7448738+03:00 [INFO] ticker: Added game rule Sandbox
+2023-01-06T19:31:53.7546128+03:00 [INFO] map: Creating new map 1
+2023-01-06T19:31:53.8855790+03:00 [INFO] mapsel: selecting the next map from the rotation queue
+2023-01-06T19:31:53.8876269+03:00 [INFO] mapsel: map queue: Origin
+2023-01-06T19:31:53.9081175+03:00 [INFO] mapsel: eligible queue: (Cluster, 1), (Omega, 1), (Moose, 1)
+2023-01-06T19:31:53.9486322+03:00 [INFO] loader: No user map found: /Maps/cluster.yml
+2023-01-06T19:31:53.9491009+03:00 [INFO] loader: Loading Map: /Maps/cluster.yml
+2023-01-06T19:32:05.5822797+03:00 [INFO] loader: Loading map file with a root node onto an existing map!
+2023-01-06T19:32:05.5993801+03:00 [INFO] map: Deleting map 1
+2023-01-06T19:32:05.6056121+03:00 [WARN] map: Setting map 1 root to entity 124, but entity thinks it is root node of map 7.
+2023-01-06T19:32:07.7325576+03:00 [INFO] station: Set up station NT14 Cluster Station PR-096 (8757).
+2023-01-06T19:32:07.7345185+03:00 [INFO] station: Adding grid 129:129 to station NT14 Cluster Station PR-096 (8757)
+2023-01-06T19:32:07.7345936+03:00 [INFO] ticker: Loaded maps in 13 849,43ms.
+2023-01-06T19:32:07.7367692+03:00 [INFO] ticker: Started game rule Sandbox
+2023-01-06T19:32:11.5473354+03:00 [INFO] SERVER: OOC чат был отключен.
+2023-01-06T19:32:12.1482365+03:00 [WARN] cfg: Unknown CVar found (typo in config?): "game.maxcharacterslost"
+2023-01-06T19:32:12.2821122+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-06T19:32:12.2875917+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T19:32:12.2967131+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-06T19:32:12.2983449+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-06T19:32:12.2983959+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-06T19:32:12.2984228+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-06T19:32:12.2984463+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-06T19:32:12.2984749+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-06T19:32:12.2984973+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-06T19:32:12.2990660+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-06T19:32:12.2991081+03:00 [INFO] net: "::": "Network thread started"
+2023-01-06T19:32:19.4075007+03:00 [INFO] net: "::": "Initiated average roundtrip time to 153,77 ms Remote time is: 31,992669728466797"
+2023-01-06T19:32:19.6313128+03:00 [INFO] net: Approved "[::1]:51297" with username "localhost@JoeGenero" user ID "ed019daf-35dd-4676-90e4-e47d67b38036" into the server
+2023-01-06T19:32:19.6352800+03:00 [INFO] net: Sending message name string table to ::1.
+2023-01-06T19:32:19.9929035+03:00 [INFO] net: "[::1]:51297": Connected
+2023-01-06T19:32:19.9987561+03:00 [INFO] cfg: [::1]:51297/ed019daf-35dd-4676-90e4-e47d67b38036: Sending server info...
+2023-01-06T19:32:20.7928068+03:00 [INFO] root: Session localhost@JoeGenero transferred to entity 12053.
+2023-01-06T19:32:22.1748943+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -6, msgT: 0, cT: 6, player: localhost@JoeGenero
+2023-01-06T19:32:32.5660570+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 623, cT: 625, player: localhost@JoeGenero
+2023-01-06T19:32:32.5881109+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 623, cT: 625, player: localhost@JoeGenero
+2023-01-06T19:32:39.9718900+03:00 [INFO] net: "[::1]:51297": Disconnected ("Client shutting down")
+2023-01-06T19:32:43.1838111+03:00 [INFO] srv: ProcessExited, shutting down...

@@ -18,6 +18,7 @@
   parent: BaseItem
   id: WoowzAdminScarecrowFake
   name: admin scarecrow
+  suffix: explodes
   components:
   - type: Sprite
     sprite: Woowz/Test/adminscarecrow.rsi

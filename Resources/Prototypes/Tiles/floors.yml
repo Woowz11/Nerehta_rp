@@ -638,13 +638,15 @@
   id: FloorRockVault
   name: tiles-rock-floor
   sprite: /Textures/Tiles/rock_vault.png
+  variants: 4
+  placementVariants: [0, 1, 2, 3]
   baseTurfs:
   - Plating
   isSubfloor: false
   canCrowbar: true
   footstepSounds:
     collection: FootstepAsteroid
-  friction: 0.30
+  friction: 0.60
   itemDrop: FloorTileItemRockVault
   thermalConductivity: 0.04
   heatCapacity: 10000

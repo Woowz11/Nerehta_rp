@@ -1,18 +1,17 @@
-﻿// https://www.shadertoy.com/view/4sXSWs
-
-light_mode unshaded;
+﻿light_mode unshaded;
 uniform sampler2D SCREEN_TEXTURE;
 uniform highp float strength;
 
 void fragment()
 {
-	highp vec2 uv = UV;
-    highp vec4 color = texture(SCREEN_TEXTURE, uv);
+    vec2 uv = UV;
+    vec2 texSize = textureSize(SCREEN_TEXTURE, 0);
 
-    highp float x = (uv.x + 4.0 ) * (uv.y + 4.0 ) * (TIME * 10.0);
-	highp vec4 grain = vec4(mod((mod(x, 13.0) + 1.0) * (mod(x, 123.0) + 1.0), 0.01) - 0.005) * strength;
-
-    grain = color * (1.0 - (grain/3));
-
-    COLOR = grain;
+    float px = texSize.x / 500.0;
+    vec2 newUV = floor(uv * texSize / px) / texSize * px;
+    float r = fract(sin(mod(dot((newUV * TIME).xy, vec2(12.9898, 78.233)), 3.14)) * 43758.5453);
+    vec4 VI = texture(SCREEN_TEXTURE, uv);
+    
+    VI = (VI * r) * 0.125 + VI * (1.0 - 0.125);
+    COLOR = vec4(VI);
 }

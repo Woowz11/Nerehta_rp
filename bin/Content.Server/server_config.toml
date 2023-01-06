@@ -13,19 +13,19 @@ id = "nerehkta_rp"
 
 [game]
 desc = ""
-#map = "WhiteMoose" 										#Какая будет карта когда запустят сервер
-hostname = "Нерехта Рп ------ [RU][LRP][18+][В разработке]" 						#Название сервера
-#maxplayers = 4096 											#Максимальное кол-во людей на сервере
-#lobbyenabled = true 										#Включенное лобби?
-lobbyduration = 30 											#Сколько нужно ждать для нового раунда когда в лобби
-defaultpreset = "secret" 									#Первоначальный режим игры
-disallowlatejoins = false 									#Не может ли игрок заходить когда уже идёт игра?
-maxcharacterslost = 32									    #Максимальное кол-во слотов которое может иметь игрок
-map_memory_depth = 1 										#Сколько раундов будет одна и таже карта
-#station_offset = false 										#Будет ли станция смещена с центра карты?
+#map = "WhiteMoose" 									
+hostname = "Нерехта Рп ------ [RU][LRP][18+][В разработке]" 					
+#maxplayers = 4096 									
+#lobbyenabled = true 						
+lobbyduration = 30 										
+defaultpreset = "secret" 							
+disallowlatejoins = false 								
+maxcharacterslost = 32									 
+map_memory_depth = 1 										
+#station_offset = false 										
 
 [physics]
-mob_pushing = true #Можно ли толкать предметы? по типу шкафчиков
+mob_pushing = true
 
 [auth]
 #mode = 0
@@ -34,11 +34,11 @@ mob_pushing = true #Можно ли толкать предметы? по тип
 #max_sounds = 32
 
 [explosion]
-tiles_per_tick = 75 #Скорость взрыва
+tiles_per_tick = 75
 
 [atmos]
-space_wind = true #Смогут ли газы перемещать сущностей
-monstermos_rip_tiles = false #Будет ли при давлении срывать плитки пола?
+space_wind = true 
+monstermos_rip_tiles = false 
 
 [vote]
 map_enabled = true
@@ -50,16 +50,11 @@ timerpreset = 30
 timeralone = 10
 
 [shuttle]
-camera_rotation_locked = true #Может ли игрок вращать камерой?
-#emergency_dock_time = 220.0 #Сколько секунд будет пристыковываться шатл
-#auto_call_time = 60 #Время в минутах через сколько автоматически вызовится шатл
-#auto_call_extension_time = 30 #Время в минутах через сколько автомотически вызовится шатл после отмены шатла
+camera_rotation_locked = true
+cargo = true
+emergency_early_launch_allowed = true
+emergency_enabled = true
 
-[chat]
-#max_message_length = 100000
-
-[afk]
-#time = 30.0
 
 [rules]
 time = 0.0
@@ -75,9 +70,6 @@ website = ""
 wiki = ""
 patreon = ""
 bug_report = ""
-
-[looc]
-#enabled = false
 
 [log]
 enabled = true
