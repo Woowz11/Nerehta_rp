@@ -1,0 +1,117 @@
+2023-01-06T14:19:26.2047052+03:00 [INFO] srv: Name: Нерехта Рп ------ [RU][LRP][18+][В разработке]
+2023-01-06T14:19:26.2132875+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-06T14:19:26.2137103+03:00 [INFO] srv: Max players: 256
+2023-01-06T14:19:27.6241074+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-06T14:19:27.7475789+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-06T14:19:27.7769355+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-06T14:19:36.1040244+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-06T14:19:43.8454703+03:00 [INFO] ticker: Restarting round!
+2023-01-06T14:19:43.8762418+03:00 [INFO] ticker: Starting round!
+2023-01-06T14:19:43.8779222+03:00 [INFO] ticker: Added game rule Sandbox
+2023-01-06T14:19:43.8822885+03:00 [INFO] map: Creating new map 1
+2023-01-06T14:19:43.9386347+03:00 [INFO] mapsel: selecting the next map from the rotation queue
+2023-01-06T14:19:43.9408069+03:00 [INFO] mapsel: map queue: Cluster
+2023-01-06T14:19:43.9530022+03:00 [INFO] mapsel: eligible queue: (Omega, 1), (Moose, 1), (Cluster, 0)
+2023-01-06T14:19:43.9666970+03:00 [INFO] loader: No user map found: /Maps/moose.yml
+2023-01-06T14:19:43.9786842+03:00 [INFO] loader: Loading Map: /Maps/moose.yml
+2023-01-06T14:19:55.6419099+03:00 [INFO] loader: Loading map file with a root node onto an existing map!
+2023-01-06T14:19:55.6600720+03:00 [INFO] map: Deleting map 1
+2023-01-06T14:19:55.6662178+03:00 [WARN] map: Setting map 1 root to entity 7, but entity thinks it is root node of map 11.
+2023-01-06T14:19:58.8737331+03:00 [INFO] station: Set up station NT14 Moose PR-840 (14150).
+2023-01-06T14:19:58.8755352+03:00 [INFO] station: Adding grid 8:8 to station NT14 Moose PR-840 (14150)
+2023-01-06T14:19:58.8755870+03:00 [INFO] ticker: Loaded maps in 14 937,23ms.
+2023-01-06T14:19:58.8775506+03:00 [INFO] ticker: Started game rule Sandbox
+2023-01-06T14:20:03.3629727+03:00 [INFO] SERVER: OOC чат был отключен.
+2023-01-06T14:20:03.9070244+03:00 [WARN] cfg: Unknown CVar found (typo in config?): "game.maxcharacterslost"
+2023-01-06T14:20:04.2357592+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-06T14:20:04.2417666+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:20:04.2500884+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-06T14:20:04.2527685+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-06T14:20:04.2528412+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-06T14:20:04.2528666+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-06T14:20:04.2528910+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-06T14:20:04.2529254+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-06T14:20:04.2529584+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-06T14:20:04.2545588+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-06T14:20:04.2546673+03:00 [INFO] net: "::": "Network thread started"
+2023-01-06T14:20:09.0961909+03:00 [INFO] statushost.http: GET /info from 46.237.57.21:60420
+2023-01-06T14:20:19.2335414+03:00 [INFO] statushost.acz: StatusHost synthesized client manifest in 10123.7798 ms!
+2023-01-06T14:20:19.3947677+03:00 [INFO] statushost.http: GET /manifest.txt from 46.237.57.21:60420
+2023-01-06T14:20:20.3447892+03:00 [INFO] statushost.http: OPTIONS /download from 46.237.57.21:60420
+2023-01-06T14:20:20.3519433+03:00 [INFO] statushost.http: POST /download from 46.237.57.21:60420
+2023-01-06T14:20:42.4473944+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:20:57.7526435+03:00 [INFO] net: "0.0.0.0": "Initiated average roundtrip time to 167,24 ms Remote time is: 33,60124425136719"
+2023-01-06T14:20:59.2551825+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:20:59.5191169+03:00 [INFO] net: Approved "46.237.57.21:60142" with username "Woowz11" user ID "e5a1fcac-f029-4de0-9675-0e94e5046500" into the server
+2023-01-06T14:20:59.5247606+03:00 [INFO] net: Sending message name string table to 46.237.57.21.
+2023-01-06T14:20:59.9797352+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9798167+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9799291+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9799887+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9800207+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9800453+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9800716+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9800982+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9801224+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9801498+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9801761+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9801991+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9802225+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9802491+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:20:59.9802739+03:00 [WARN] net: "0.0.0.0": "Socket threw exception; would block - send buffer full? Increase in NetPeerConfiguration"
+2023-01-06T14:21:01.4523889+03:00 [INFO] net: "46.237.57.21:60142": Connected
+2023-01-06T14:21:01.4602269+03:00 [INFO] cfg: 46.237.57.21:60142/e5a1fcac-f029-4de0-9675-0e94e5046500: Sending server info...
+2023-01-06T14:21:02.3551785+03:00 [INFO] root: Session Woowz11 transferred to entity 18015.
+2023-01-06T14:21:04.5279160+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -6, msgT: 0, cT: 6, player: Woowz11
+2023-01-06T14:21:13.5444417+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -3, msgT: 544, cT: 547, player: Woowz11
+2023-01-06T14:21:13.5679459+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -3, msgT: 544, cT: 547, player: Woowz11
+2023-01-06T14:21:13.5719265+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 545, cT: 547, player: Woowz11
+2023-01-06T14:21:13.5768095+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 545, cT: 547, player: Woowz11
+2023-01-06T14:21:13.5769375+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 545, cT: 547, player: Woowz11
+2023-01-06T14:21:13.5770049+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 545, cT: 547, player: Woowz11
+2023-01-06T14:21:14.8721548+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -9, msgT: 618, cT: 627, player: Woowz11
+2023-01-06T14:21:15.3041696+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -25, msgT: 628, cT: 653, player: Woowz11
+2023-01-06T14:21:16.1366273+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 702, cT: 703, player: Woowz11
+2023-01-06T14:21:19.4411006+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:21:43.9282653+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 2364, cT: 2365, player: Woowz11
+2023-01-06T14:22:07.4704114+03:00 [INFO] Explosion: Processed 0 tiles in 37,7507ms
+2023-01-06T14:22:07.5355003+03:00 [INFO] Explosion: Processed 1 tiles in 51,6841ms
+2023-01-06T14:22:07.5626044+03:00 [INFO] Explosion: Processed 1 tiles in 10,8204ms
+2023-01-06T14:22:07.5909415+03:00 [INFO] Explosion: Processed 8 tiles in 13,4971ms
+2023-01-06T14:22:07.6052874+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:22:07.6202689+03:00 [INFO] Explosion: Processed 4 tiles in 7,0251ms
+2023-01-06T14:22:07.6481109+03:00 [INFO] Explosion: Processed 6 tiles in 8,2521ms
+2023-01-06T14:22:07.6776263+03:00 [INFO] Explosion: Processed 2 tiles in 10,1677ms
+2023-01-06T14:22:09.5824799+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 3899, cT: 3900, player: Woowz11
+2023-01-06T14:22:22.3813296+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -6, msgT: 4662, cT: 4668, player: Woowz11
+2023-01-06T14:22:33.9883332+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:23:02.8965412+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:23:27.8989641+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:24:11.4620900+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:24:54.9616965+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -5, msgT: 13787, cT: 13792, player: Woowz11
+2023-01-06T14:24:56.8992280+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 13907, cT: 13908, player: Woowz11
+2023-01-06T14:25:08.9377572+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 14628, cT: 14630, player: Woowz11
+2023-01-06T14:25:08.9380163+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 14628, cT: 14630, player: Woowz11
+2023-01-06T14:25:09.6734733+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:25:26.3491705+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -15, msgT: 15658, cT: 15673, player: Woowz11
+2023-01-06T14:25:26.3492767+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -15, msgT: 15658, cT: 15673, player: Woowz11
+2023-01-06T14:25:26.3493150+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -9, msgT: 15664, cT: 15673, player: Woowz11
+2023-01-06T14:25:26.3493627+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -9, msgT: 15664, cT: 15673, player: Woowz11
+2023-01-06T14:25:26.3494021+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 15671, cT: 15673, player: Woowz11
+2023-01-06T14:25:26.3494363+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 15671, cT: 15673, player: Woowz11
+2023-01-06T14:25:48.7934261+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:25:49.0568535+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -3, msgT: 17027, cT: 17030, player: Woowz11
+2023-01-06T14:25:54.4508416+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -13, msgT: 17341, cT: 17354, player: Woowz11
+2023-01-06T14:25:54.4509669+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -13, msgT: 17341, cT: 17354, player: Woowz11
+2023-01-06T14:25:54.4510199+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -9, msgT: 17345, cT: 17354, player: Woowz11
+2023-01-06T14:25:54.4563876+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 17352, cT: 17354, player: Woowz11
+2023-01-06T14:25:58.9678650+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 17623, cT: 17625, player: Woowz11
+2023-01-06T14:25:59.0189719+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 17626, cT: 17628, player: Woowz11
+2023-01-06T14:25:59.0191879+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 17626, cT: 17628, player: Woowz11
+2023-01-06T14:25:59.1498087+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -5, msgT: 17631, cT: 17636, player: Woowz11
+2023-01-06T14:26:11.6453530+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:26:36.7045258+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:27:01.9560419+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:27:34.3786171+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:27:39.9987532+03:00 [INFO] net: "46.237.57.21:60142": Disconnected ("Client shutting down")
+2023-01-06T14:27:42.5740116+03:00 [INFO] srv: ProcessExited, shutting down...

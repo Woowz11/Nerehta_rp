@@ -124,7 +124,12 @@ namespace Content.Client.Fluids
 
         private void RandomizeRotation(SpriteComponent sprite)
         {
-            float rotationDegrees = _random.Next(0, 359); // randomly select a rotation for our puddle sprite.
+		  float rand = _random.Next(0, 3);
+             float rotationDegrees = 0;
+		  if (rand >= 3){rotationDegrees = 0;}
+		  else if (rand >= 2){rotationDegrees = 90;}
+	       else if (rand >= 1){rotationDegrees = 180;}
+		  else {rotationDegrees = 270;}
             sprite.Rotation = Angle.FromDegrees(rotationDegrees); // sets the sprite's rotation to the one we randomly selected.
         }
     }

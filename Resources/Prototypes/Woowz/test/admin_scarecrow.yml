@@ -25,11 +25,7 @@
   - type: Item
     sprite: Woowz/Test/adminscarecrow.rsi
   - type: OnUseTimerTrigger
-    delay: 5
-    initialBeepDelay: 10
-    beepSound: /Audio/Effects/adminhelp.ogg
-    startOnStick: true
-    canToggleStartOnStick: true
+    delay: 0
   - type: Explosive
     explosionType: DefaultHeat
     totalIntensity: 500

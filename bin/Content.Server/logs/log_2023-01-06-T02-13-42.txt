@@ -1,0 +1,102 @@
+2023-01-06T14:13:42.9049981+03:00 [INFO] srv: Name: Нерехта Рп ------ [RU][LRP][18+][В разработке]
+2023-01-06T14:13:42.9117473+03:00 [INFO] srv: TickRate: 60(16,67ms)
+2023-01-06T14:13:42.9120851+03:00 [INFO] srv: Max players: 256
+2023-01-06T14:13:43.9277065+03:00 [INFO] szr: Serializer Types Hash: 93C66E7A0CF016EF983AC8F688B1AFF22BE1EA89E14359E2534362B8AB90A18D
+2023-01-06T14:13:44.0099954+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/development.toml"
+2023-01-06T14:13:44.0121870+03:00 [INFO] configpreset: Loaded config preset: "/ConfigPresets/Build/debug.toml"
+2023-01-06T14:13:52.1055566+03:00 [INFO] net.upnp: Peer 0.0.0.0: Successfully UPnP port forwarded 1212/udp and 1212/tcp
+2023-01-06T14:14:00.6866700+03:00 [INFO] ticker: Restarting round!
+2023-01-06T14:14:00.7191798+03:00 [INFO] ticker: Starting round!
+2023-01-06T14:14:00.7207392+03:00 [INFO] ticker: Added game rule Sandbox
+2023-01-06T14:14:00.7261175+03:00 [INFO] map: Creating new map 1
+2023-01-06T14:14:00.7759840+03:00 [INFO] mapsel: selecting the next map from the rotation queue
+2023-01-06T14:14:00.7775691+03:00 [INFO] mapsel: map queue: Moose
+2023-01-06T14:14:00.7895792+03:00 [INFO] mapsel: eligible queue: (Cluster, 1), (Omega, 1), (Moose, 0)
+2023-01-06T14:14:00.8005804+03:00 [INFO] loader: No user map found: /Maps/cluster.yml
+2023-01-06T14:14:00.8120734+03:00 [INFO] loader: Loading Map: /Maps/cluster.yml
+2023-01-06T14:14:09.1434114+03:00 [INFO] loader: Loading map file with a root node onto an existing map!
+2023-01-06T14:14:09.1598578+03:00 [INFO] map: Deleting map 1
+2023-01-06T14:14:09.1653978+03:00 [WARN] map: Setting map 1 root to entity 124, but entity thinks it is root node of map 7.
+2023-01-06T14:14:11.3029104+03:00 [INFO] station: Set up station NT14 Cluster Station PR-334 (8757).
+2023-01-06T14:14:11.3050581+03:00 [INFO] station: Adding grid 129:129 to station NT14 Cluster Station PR-334 (8757)
+2023-01-06T14:14:11.3051388+03:00 [INFO] ticker: Loaded maps in 10 529,44ms.
+2023-01-06T14:14:11.3082405+03:00 [INFO] ticker: Started game rule Sandbox
+2023-01-06T14:14:14.9756058+03:00 [INFO] SERVER: OOC чат был отключен.
+2023-01-06T14:14:15.5426507+03:00 [WARN] cfg: Unknown CVar found (typo in config?): "game.maxcharacterslost"
+2023-01-06T14:14:15.7838181+03:00 [INFO] root: Server Version 0.77.0.2 -> Ready
+2023-01-06T14:14:15.7896752+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:14:15.7998311+03:00 [INFO] net: "0.0.0.0": "Socket bound to 0.0.0.0:1212: True"
+2023-01-06T14:14:15.8014670+03:00 [INFO] net: "0.0.0.0": "Attempting UPnP discovery"
+2023-01-06T14:14:15.8015453+03:00 [INFO] net: "0.0.0.0": "Network thread started"
+2023-01-06T14:14:15.8015747+03:00 [INFO] net: "0.0.0.0": "Received UPnP candidate: http://192.168.1.1:1900/ipc"
+2023-01-06T14:14:15.8016004+03:00 [INFO] net: "0.0.0.0": "UPnP discovery complete, using http://192.168.1.1:1900/ipc"
+2023-01-06T14:14:15.8016341+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox UDP proto: UDP"
+2023-01-06T14:14:15.8016596+03:00 [INFO] net: "0.0.0.0": "Sent UPnP port forward request. Ext port: 1212 int port: 1212 desc: RobustToolbox TCP proto: TCP"
+2023-01-06T14:14:15.8027952+03:00 [INFO] net: "::": "Socket bound to [::]:1212: True"
+2023-01-06T14:14:15.8028437+03:00 [INFO] net: "::": "Network thread started"
+2023-01-06T14:14:34.3027648+03:00 [INFO] statushost.http: GET /info from 46.237.57.21:52472
+2023-01-06T14:14:34.4876857+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:14:46.2799069+03:00 [INFO] statushost.acz: StatusHost synthesized client manifest in 11963.0289 ms!
+2023-01-06T14:14:46.5701621+03:00 [INFO] statushost.http: GET /manifest.txt from 46.237.57.21:52472
+2023-01-06T14:14:47.6396359+03:00 [INFO] statushost.http: OPTIONS /download from 46.237.57.21:52472
+2023-01-06T14:14:47.6489751+03:00 [INFO] statushost.http: POST /download from 46.237.57.21:52472
+2023-01-06T14:15:14.3201943+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:15:32.5012484+03:00 [INFO] net: "0.0.0.0": "Initiated average roundtrip time to 166,65 ms Remote time is: 39,07635851279298"
+2023-01-06T14:15:34.8391262+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:15:35.1391765+03:00 [INFO] net: Approved "46.237.57.21:50382" with username "Woowz11" user ID "e5a1fcac-f029-4de0-9675-0e94e5046500" into the server
+2023-01-06T14:15:35.1438658+03:00 [INFO] net: Sending message name string table to 46.237.57.21.
+2023-01-06T14:15:36.8545558+03:00 [INFO] net: "46.237.57.21:50382": Connected
+2023-01-06T14:15:36.8638170+03:00 [INFO] cfg: 46.237.57.21:50382/e5a1fcac-f029-4de0-9675-0e94e5046500: Sending server info...
+2023-01-06T14:15:37.7935115+03:00 [INFO] root: Session Woowz11 transferred to entity 12088.
+2023-01-06T14:15:39.4640108+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -6, msgT: 0, cT: 6, player: Woowz11
+2023-01-06T14:15:50.1368530+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:16:09.1857432+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:16:22.6560150+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 2431, cT: 2433, player: Woowz11
+2023-01-06T14:16:28.6165706+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 2790, cT: 2791, player: Woowz11
+2023-01-06T14:16:28.6345464+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 2790, cT: 2791, player: Woowz11
+2023-01-06T14:16:30.2510391+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -2, msgT: 2887, cT: 2889, player: Woowz11
+2023-01-06T14:16:40.1681820+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -8, msgT: 3476, cT: 3484, player: Woowz11
+2023-01-06T14:16:43.3708838+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -4, msgT: 3672, cT: 3676, player: Woowz11
+2023-01-06T14:16:44.3969820+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -1, msgT: 3736, cT: 3737, player: Woowz11
+2023-01-06T14:16:47.9089624+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -11, msgT: 3937, cT: 3948, player: Woowz11
+2023-01-06T14:16:48.1379933+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -12, msgT: 3950, cT: 3962, player: Woowz11
+2023-01-06T14:16:48.1388719+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -12, msgT: 3950, cT: 3962, player: Woowz11
+2023-01-06T14:16:48.1489102+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -12, msgT: 3950, cT: 3962, player: Woowz11
+2023-01-06T14:16:51.0886236+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -8, msgT: 4131, cT: 4139, player: Woowz11
+2023-01-06T14:16:51.1666432+03:00 [WARN] net.ent: Got late MsgEntity! Diff: -3, msgT: 4141, cT: 4144, player: Woowz11
+2023-01-06T14:16:51.6947123+03:00 [INFO] Explosion: Processed 0 tiles in 35,6371ms
+2023-01-06T14:16:51.7419483+03:00 [INFO] Explosion: Processed 1 tiles in 33,1306ms
+2023-01-06T14:16:51.7764987+03:00 [INFO] Explosion: Processed 1 tiles in 8,0964ms
+2023-01-06T14:16:51.7896867+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:16:51.8015926+03:00 [INFO] Explosion: Processed 1 tiles in 10,425ms
+2023-01-06T14:16:51.8219704+03:00 [INFO] Explosion: Processed 1 tiles in 12,647ms
+2023-01-06T14:16:51.8444454+03:00 [INFO] Explosion: Processed 13 tiles in 7,2778ms
+2023-01-06T14:16:51.8661853+03:00 [INFO] Explosion: Processed 4 tiles in 7,0095ms
+2023-01-06T14:16:51.8870839+03:00 [INFO] Explosion: Processed 1 tiles in 12,5378ms
+2023-01-06T14:17:13.7907526+03:00 [INFO] Explosion: Processed 11 tiles in 7,7074ms
+2023-01-06T14:17:13.8111122+03:00 [INFO] Explosion: Processed 6 tiles in 8,0779ms
+2023-01-06T14:17:13.8324144+03:00 [INFO] Explosion: Processed 7 tiles in 9,2876ms
+2023-01-06T14:17:13.8589065+03:00 [INFO] Explosion: Processed 9 tiles in 13,597ms
+2023-01-06T14:17:13.8872213+03:00 [INFO] Explosion: Processed 8 tiles in 8,7265ms
+2023-01-06T14:17:13.9052234+03:00 [INFO] Explosion: Processed 14 tiles in 7,3244ms
+2023-01-06T14:17:13.9262161+03:00 [INFO] Explosion: Processed 24 tiles in 7,1699ms
+2023-01-06T14:17:13.9517957+03:00 [INFO] Explosion: Processed 17 tiles in 9,4331ms
+2023-01-06T14:17:13.9787030+03:00 [INFO] Explosion: Processed 12 tiles in 10,8423ms
+2023-01-06T14:17:14.0004420+03:00 [INFO] Explosion: Processed 1 tiles in 7,8027ms
+2023-01-06T14:17:14.0184395+03:00 [INFO] Explosion: Processed 8 tiles in 7,617ms
+2023-01-06T14:17:14.0383044+03:00 [INFO] Explosion: Processed 16 tiles in 7,2287ms
+2023-01-06T14:17:14.0630375+03:00 [INFO] Explosion: Processed 13 tiles in 8,2763ms
+2023-01-06T14:17:14.0752757+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:17:14.0844066+03:00 [INFO] Explosion: Processed 14 tiles in 7,4548ms
+2023-01-06T14:17:14.1095800+03:00 [INFO] Explosion: Processed 33 tiles in 7,1067ms
+2023-01-06T14:17:14.1368832+03:00 [INFO] Explosion: Processed 6 tiles in 9,7869ms
+2023-01-06T14:17:14.1576289+03:00 [INFO] Explosion: Processed 19 tiles in 7,0229ms
+2023-01-06T14:17:14.1794185+03:00 [INFO] Explosion: Processed 5 tiles in 7,5911ms
+2023-01-06T14:17:14.2056309+03:00 [INFO] Explosion: Processed 24 tiles in 7,2634ms
+2023-01-06T14:17:14.2291269+03:00 [INFO] Explosion: Processed 7 tiles in 8,5044ms
+2023-01-06T14:17:14.2535421+03:00 [INFO] Explosion: Processed 21 tiles in 7,0195ms
+2023-01-06T14:17:14.2690379+03:00 [INFO] Explosion: Processed 1 tiles in 1,3768ms
+2023-01-06T14:17:58.3855260+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:18:29.3796789+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:18:45.2250411+03:00 [WARN] eng: MainLoop: Cannot keep up!
+2023-01-06T14:18:50.6893899+03:00 [INFO] srv: ProcessExited, shutting down...
