@@ -5,19 +5,28 @@
         "y": 32
     },
     "license": "CC-BY-SA-3.0",
-    "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/59f2a4e10e5ba36033c9734ddebfbbdc6157472d",
+    "copyright": "By Woowz11",
     "states": [
         {
             "name": "nuclearbomb_base"
         },
         {
-            "name": "nuclearbomb_exploding"
+            "name": "nuclearbomb_exploding",
+            "delays": [
+              0.2,
+              0.2
+            ]
         },
         {
             "name": "nuclearbomb_safetyoff"
         },
         {
-            "name": "nuclearbomb_timing"
+            "name": "nuclearbomb_timing",
+            "delays": [
+              0.2,
+              0.2
+            ]
+
         }
     ]
 }

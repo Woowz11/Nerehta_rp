@@ -8,6 +8,14 @@
   checkCanInteract: false
 
 - type: instantAction
+  id: Poop
+  useDelay: 60
+  icon: Interface/Actions/scream.png
+  name: action-name-poop
+  description: action-description-poop
+  serverEvent: !type:PoopActionEvent
+
+- type: instantAction
   id: TurnUndead
   name: turn-undead-action-name
   description: turn-undead-action-description
